@@ -67,3 +67,4 @@ class AppBinding extends Bindings {
     Get.put<ChatController>(ChatController(), permanent: true);
   }
 }
+
